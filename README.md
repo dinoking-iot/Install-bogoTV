@@ -44,3 +44,6 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
 
 ✨ Chạy lại script lần nữa là uninstall
 
+Download 
+
+https://github.com/dinoking-iot/Tong-hop-bo-go-TV/releases/tag/bogotvV40
