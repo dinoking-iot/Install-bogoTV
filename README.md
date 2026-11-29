@@ -42,4 +42,5 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
    
 📂 File log chi tiết được lưu tự động tại ~/Documents/bogotv_install.log giúp dễ dàng kiểm tra nếu có sự cố phát sinh.
 
-Chạy lại script lần nữa là uninstall
+✨ Chạy lại script lần nữa là uninstall
+
