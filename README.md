@@ -34,10 +34,12 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
  
 2. Mở Terminal tại thư mục chứa file và cấp quyền chạy:
   ```bash
-4. chmod +x install_bogotv.sh
+  chmod +x install_bogotv.sh
    ```
-5. Chạy lệnh ./install_bogotv.sh (hoặc click đúp để chạy) và chọn tùy chọn trên giao diện cửa sổ hiện ra.
+3. Chạy lệnh ./install_bogotv.sh (hoặc click đúp để chạy) và chọn tùy chọn trên giao diện cửa sổ hiện ra.
    
-6. Đăng xuất (Log out) và đăng nhập lại là có thể gõ tiếng Việt ngay!
+4. Đăng xuất (Log out) và đăng nhập lại là có thể gõ tiếng Việt ngay!
    
 📂 File log chi tiết được lưu tự động tại ~/Documents/bogotv_install.log giúp dễ dàng kiểm tra nếu có sự cố phát sinh.
+
+Chạy lại script lần nữa là uninstall
