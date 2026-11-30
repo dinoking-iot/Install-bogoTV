@@ -46,4 +46,4 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
 
 Download 
 
-https://github.com/dinoking-iot/Tong-hop-bo-go-TV/releases/tag/bogotvV40
+https://github.com/dinoking-iot/Install-bogoTV/releases/tag/bogotvV40
