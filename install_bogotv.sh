@@ -134,9 +134,9 @@ if [ "$ENGINE" = "lotus" ]; then
             for t in konsole gnome-terminal xfce4-terminal xterm; do command -v $t &>/dev/null && TERM_BIN=$t && break; done
             if [ -n "$HELPER" ] && [ -n "$TERM_BIN" ]; then
                 if [ "$HELPER" = "yay" ]; then
-                    FLAGS="--needed --noconfirm --answerdiff None --answerclean None --answeredit None --removemake --cleanafter"
+                    FLAGS="--needed --noconfirm --answerdiff None --answerclean None --answeredit None --removemake --cleanafter --sudoloop"
                 else
-                    FLAGS="--needed --noconfirm --skipreview"
+                    FLAGS="--needed --noconfirm --skipreview --sudoloop"
                 fi
                 AUR_SCRIPT=$(mktemp /tmp/lotus_aur.XXXXXX.sh)
                 cat > "$AUR_SCRIPT" << 'EOS'
@@ -166,25 +166,34 @@ EOS
     fi
 fi
 
-(
-echo "10"; echo "# Cài đặt gói..."
-if command -v pacman &>/dev/null; then
-    as_root pacman -S --needed --noconfirm fcitx5 fcitx5-im fcitx5-configtool fcitx5-qt fcitx5-gtk >> "$LOG_FILE" 2>&1
-    [ "$ENGINE" != "lotus" ] && as_root pacman -S --needed --noconfirm "fcitx5-$ENGINE" >> "$LOG_FILE" 2>&1
-elif command -v apt-get &>/dev/null; then
-    as_root apt-get update >> "$LOG_FILE" 2>&1
-    as_root apt-get install -y fcitx5 "fcitx5-$ENGINE" fcitx5-config-qt fcitx5-frontend-all >> "$LOG_FILE" 2>&1
-elif command -v dnf &>/dev/null; then
-    as_root dnf install -y fcitx5 "fcitx5-$ENGINE" fcitx5-configtool fcitx5-qt fcitx5-gtk >> "$LOG_FILE" 2>&1
-fi
+# Gom TẤT CẢ lệnh cần root vào MỘT script, chỉ hỏi mật khẩu 1 lần
+ROOT_SH=$(mktemp /tmp/bogotv_root.XXXXXX.sh)
+{
+    echo '#!/bin/bash'
+    echo "exec >> '$LOG_FILE' 2>&1"
+    if command -v pacman &>/dev/null; then
+        echo "pacman -S --needed --noconfirm fcitx5 fcitx5-im fcitx5-configtool fcitx5-qt fcitx5-gtk"
+        [ "$ENGINE" != "lotus" ] && echo "pacman -S --needed --noconfirm fcitx5-$ENGINE"
+    elif command -v apt-get &>/dev/null; then
+        echo "apt-get update"
+        echo "apt-get install -y fcitx5 fcitx5-$ENGINE fcitx5-config-qt fcitx5-frontend-all"
+    elif command -v dnf &>/dev/null; then
+        echo "dnf install -y fcitx5 fcitx5-$ENGINE fcitx5-configtool fcitx5-qt fcitx5-gtk"
+    fi
+    # Xoá các dòng bản cũ từng ghi vào /etc/environment
+    echo "sed -i -e '/_IM_MODULE/d' -e '/XMODIFIERS/d' /etc/environment 2>/dev/null"
+    if [ "$ENGINE" = "lotus" ]; then
+        echo "systemctl enable --now fcitx5-lotus-server@$(whoami).service || echo '[ERROR] Không bật được fcitx5-lotus-server'"
+    fi
+} > "$ROOT_SH"
+chmod 644 "$ROOT_SH"
 
-if [ "$ENGINE" = "lotus" ]; then
-    as_root systemctl enable --now "fcitx5-lotus-server@$(whoami).service" >> "$LOG_FILE" 2>&1 || echo "[ERROR] Không bật được fcitx5-lotus-server" >> "$LOG_FILE"
-fi
+(
+echo "10"; echo "# Cài đặt gói (nhập mật khẩu 1 lần)..."
+as_root bash "$ROOT_SH"
+rm -f "$ROOT_SH"
 
 echo "35"; echo "# Dọn biến môi trường cũ..."
-# Xoá các dòng bản cũ từng ghi vào /etc/environment và file shell
-as_root sed -i -e '/_IM_MODULE/d' -e '/XMODIFIERS/d' /etc/environment 2>/dev/null
 for f in ~/.bashrc ~/.profile ~/.xprofile ~/.bash_profile; do
     [ -f "$f" ] && sed -i -e '/GTK_IM_MODULE/d' -e '/QT_IM_MODULE/d' -e '/XMODIFIERS/d' "$f"
 done
