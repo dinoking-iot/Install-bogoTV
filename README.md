@@ -33,8 +33,10 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
 1. Tải file install_bogotv.sh về máy.
  
 2. Mở Terminal tại thư mục chứa file và cấp quyền chạy:
+   
   ```bash
   chmod +x install_bogotv.sh
+  ./install_bogotv.sh
    ```
 3. Chạy lệnh ./install_bogotv.sh (hoặc click đúp để chạy) và chọn tùy chọn trên giao diện cửa sổ hiện ra.
    
