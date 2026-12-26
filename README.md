@@ -1,8 +1,12 @@
 # 🚀 Cài đặt Bộ Gõ Tiếng Việt (Fcitx5: Lotus / Bamboo / Unikey) siêu tốc chỉ với 1 click trên Linux! 🇻🇳🐧
 
-Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng Việt, thiết lập biến môi trường hay cấu hình Wayland/X11 quá rắc rối? Script install_bogotv.sh sẽ tự động hóa toàn bộ quy trình từ A đến Z với giao diện trực quan, dễ dùng cho cả người mới lẫn người dùng lâu năm!
+> Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng Việt, thiết lập biến môi trường hay cấu hình Wayland/X11 quá rắc rối? Script install_bogotv.sh sẽ tự động hóa toàn bộ quy trình từ A đến Z với giao diện trực quan, dễ dùng cho cả người mới lẫn người dùng lâu năm!
+
+---
 
 ✨ Điểm nổi bật của script:
+
+---
 
 👉 Hỗ trợ đa nền tảng Linux phổ biến: Tự động nhận diện và cài đặt mượt mà trên Arch / BigLinux (pacman, tự động kéo AUR qua yay/paru), Ubuntu / Debian / Linux Mint / Zorin OS (apt), và Fedora (dnf).
 
@@ -28,7 +32,11 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
 
 • Hỗ trợ chạy dòng lệnh tự động (--mode và --engine) cho anh em thích vọc vạch hoặc đóng gói hệ thống.
 
+---
+
 🛠️ Hướng dẫn sử dụng cực đơn giản:
+
+---
 
 1. Tải file install_bogotv.sh về máy.
  
@@ -45,6 +53,8 @@ Bạn mới chuyển sang Linux và thấy việc cài đặt bộ gõ tiếng V
 📂 File log chi tiết được lưu tự động tại ~/Documents/bogotv_install.log giúp dễ dàng kiểm tra nếu có sự cố phát sinh.
 
 ✨ Chạy lại script lần nữa là uninstall
+
+---
 
 Download 
 
