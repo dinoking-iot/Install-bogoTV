@@ -14,9 +14,11 @@
 
 > VI: Công cụ tự động hóa chỉ với một cú nhấp chuột để cài đặt hoặc gỡ bỏ hoàn toàn bộ gõ tiếng Việt (Lotus, Bamboo, Unikey) trên các bản phân phối Linux phổ biến, tối ưu hóa sâu cho cả X11 và KDE Wayland.
 
-───
+---
 
 📊 Technical Specs / Thông số kỹ thuật
+
+---
 
 • OS Support / Hệ điều hành: Arch, BigLinux, Ubuntu, Debian, Mint, Zorin OS, Fedora
 
@@ -28,9 +30,11 @@
 
 • Diagnostic Log / Nhật ký lỗi: ~/Documents/bogotv_install.log
 
-───
+---
 
 ✨ Key Highlights / Điểm nổi bật
+
+---
 
 • Multi-Distro Automation / Tự động hóa đa nền tảng: Detects your Linux base and handles packages automatically via pacman (with yay/paru AUR helpers), apt, or dnf. (Tự động nhận diện hệ điều hành và cài đặt gói qua pacman kèm trình hỗ trợ AUR, apt hoặc dnf.)
 
@@ -42,9 +46,11 @@
 
 • One-Click Clean Removal / Gỡ cài đặt sạch sẽ: Re-running the tool switches to removal mode to wipe configs and packages without leaving system conflicts. (Chạy lại tệp thực thi lần nữa sẽ tự chuyển sang chế độ gỡ bỏ toàn bộ cấu hình và gói cài đặt để tránh xung đột.)
 
-───
+---
 
 🚀 Installation Guide / Hướng dẫn sử dụng
+
+---
 
 1. Download Script / Tải tệp cài đặt: Grab the latest install_bogotv.sh package from the Releases page or repository files. (Tải tệp install_bogotv.sh mới nhất từ mục Releases hoặc danh sách tệp của kho lưu trữ.)
    
@@ -52,7 +58,7 @@
 
 3. Re-Login / Đăng nhập lại: Log out of your current desktop session and sign back in to start typing Vietnamese immediately. (Đăng xuất khỏi phiên làm việc hiện tại và đăng nhập lại để bắt đầu gõ tiếng Việt.)
 
-───
+---
 
 <div align="center">
 <a href="https://github.com/dinoking-iot/Install-bogoTV/releases/latest">
@@ -61,6 +67,7 @@
 </div>
 
 
+---
 
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
@@ -68,6 +75,6 @@
 
 • Issue Reports / Báo cáo sự cố: Check the generated log file inside your Documents folder and share details with the community if troubleshooting is needed. (Kiểm tra tệp nhật ký được tạo tự động trong thư mục Documents và chia sẻ thông tin khi cần hỗ trợ xử lý sự cố.)
 
-───
+---
 
 If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
