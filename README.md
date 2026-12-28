@@ -3,7 +3,7 @@
 <p>
 <img src="https://img.shields.io/badge/Platform-Linux_Distros-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
 <img src="https://img.shields.io/badge/Core-Shell_Script_%2B_Fcitx5-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Core" />
-<img src="https://img.shields.io/badge/Release-v40-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/github/v/release/dinoking-iot/install-bogotv?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
 <img src="https://img.shields.io/badge/Display-X11_%2B_KDE_Wayland-brightgreen?style=for-the-badge" alt="Display" />
 <img src="https://img.shields.io/badge/Action-Install_%26_Uninstall-orange?style=for-the-badge" alt="Action" />
 </p>
@@ -65,7 +65,6 @@
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_SCRIPT-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Script" />
 </a>
 </div>
-
 
 ---
 
